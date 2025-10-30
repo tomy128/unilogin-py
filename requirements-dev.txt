@@ -1,0 +1,22 @@
+# 开发依赖
+-r requirements.txt
+
+# 测试框架
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# 代码质量
+black>=22.0.0
+flake8>=5.0.0
+mypy>=1.0.0
+isort>=5.10.0
+
+# 示例依赖
+flask>=2.0.0
+fastapi>=0.68.0
+uvicorn>=0.15.0
+
+# 文档生成
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0

@@ -1,0 +1,29 @@
+# 包含项目文档
+include README.md
+include LICENSE
+include CHANGELOG.md
+include requirements.txt
+include requirements-dev.txt
+
+# 包含配置文件
+include pytest.ini
+include .gitignore
+include MANIFEST.in
+
+# 包含示例代码
+recursive-include examples *.py
+recursive-include examples *.md
+
+# 包含测试文件
+recursive-include tests *.py
+
+# 排除不必要的文件
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.pyd
+global-exclude __pycache__
+global-exclude .pytest_cache
+global-exclude .coverage
+global-exclude htmlcov
+global-exclude .DS_Store
+global-exclude *.egg-info
